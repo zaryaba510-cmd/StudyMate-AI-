@@ -1,44 +1,10 @@
 
 # Summary
 
-StudyMate AI - Student Assistant
+StudyMate AI is a student assistant prototype designed to help students with educational questions.
 
-StudyMate AI is a personal educational assistant designed to help students learn smarter every day.
+It includes subject selection for General Knowledge, Mathematics, Science, English, Computer Studies, and Urdu.
 
-## Features
+The project provides a simple interface where students can select a subject, enter a question, and receive a demo response.
 
-- Ask educational questions.
-- Select different subjects.
-- Mathematics learning support.
-- Science learning support.
-- English and Urdu learning support.
-- Computer Studies.
-- General Knowledge.
-- Simple and user-friendly interface.
-
-## Subjects
-
-- General Knowledge
-- Mathematics
-- Science
-- English
-- Computer Studies
-- Urdu
-
-## Project Description
-
-StudyMate AI is a student project prototype that aims to make learning easier and more accessible for students.
-
-Students can select a subject, write a question, and get educational support.
-
-## Future Improvements
-
-- Real AI-powered answers.
-- Image-based question solving.
-- Automatic notes generation.
-- MCQs and quizzes.
-- Urdu and English AI support.
-
-## Project Status
-
-Educational Prototype - Demo Version.
+This is an educational prototype. Real AI-powered answers require a secure AI service integration.

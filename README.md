@@ -1,3 +1,3 @@
 # StudyMate  Ai
-## Summary 
+## Summary
 StudyMate AI — طالبِ علموں کے لیے آسان مددگار ٹول۔

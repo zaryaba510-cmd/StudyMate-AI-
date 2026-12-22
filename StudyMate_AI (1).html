@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ur">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StudyMate AI — Student Assistant</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial;background:#f3f6ff;color:#172033}
+header{background:linear-gradient(120deg,#243b80,#5678d8);color:white;padding:28px 18px;text-align:center}
+header h1{margin:0;font-size:30px}header p{margin:8px 0 0}
+main{max-width:760px;margin:28px auto;padding:0 14px}.panel{background:white;border-radius:18px;padding:22px;box-shadow:0 8px 30px #182b5b15}
+label{display:block;font-weight:650;margin:12px 0 8px}select,textarea{width:100%;padding:13px;border:1px solid #ccd4e7;border-radius:10px;font:inherit;background:#fff}
+textarea{min-height:120px;resize:vertical}button{border:0;border-radius:10px;background:#3456b5;color:white;padding:13px 20px;font-weight:700;font-size:15px;margin-top:12px;cursor:pointer}
+#answer{margin-top:18px;padding:16px;border-radius:12px;background:#f0f4ff;white-space:pre-wrap;line-height:1.65;display:none}
+.note{font-size:13px;color:#64708a;margin-top:18px}footer{text-align:center;color:#78829a;padding:25px;font-size:13px}
+</style></head>
+<body>
+<header><h1>📘 StudyMate AI</h1><p>آپ کا ذاتی تعلیمی معاون — Learn smarter, every day</p></header>
+<main><section class="panel">
+<h2>اپنا سوال پوچھیں</h2>
+<p>موضوع منتخب کریں اور اپنا سوال لکھیں۔</p>
+<label for="subject">مضمون</label>
+<select id="subject"><option>General Knowledge</option><option>Mathematics</option><option>Science</option><option>English</option><option>Computer Studies</option><option>Urdu</option></select>
+<label for="question">آپ کا سوال</label>
+<textarea id="question" placeholder="مثلاً مصنوعی ذہانت کیا ہے؟"></textarea>
+<button onclick="ask()">جواب حاصل کریں</button>
+<div id="answer" aria-live="polite"></div>
+<p class="note">تعلیمی پروٹوٹائپ: یہ ڈیمو نمونہ جوابات دیتا ہے؛ حقیقی AI جوابات کے لیے محفوظ AI سروس/API منسلک کرنا ضروری ہے۔</p>
+</section></main><footer>StudyMate AI · Student Project Prototype</footer>
+<script>
+function ask(){
+ const q=document.getElementById('question').value.trim(),s=document.getElementById('subject').value,a=document.getElementById('answer');
+ if(!q){a.style.display='block';a.textContent='براہِ کرم پہلے اپنا سوال لکھیں۔';return;}
+ let response='آپ کا سوال: '+q+'\n\nمضمون: '+s+'\n\nیہ StudyMate AI کا ابتدائی ڈیمو ہے۔ اپنے سوال کو چھوٹے حصوں میں تقسیم کریں، اہم اصطلاحات کی تعریف لکھیں، اور مثال کے ساتھ جواب سمجھنے کی کوشش کریں۔\n\nنوٹ: اس پروٹوٹائپ میں ابھی حقیقی AI ماڈل منسلک نہیں ہے، اس لیے اسے اصل AI جواب نہ سمجھیں۔';
+ if(q.toLowerCase().includes('artificial intelligence')||q.includes('مصنوعی ذہانت')||q.toLowerCase().includes('ai کیا')){
+ response='مصنوعی ذہانت (Artificial Intelligence یا AI) کمپیوٹر سائنس کی ایسی ٹیکنالوجی ہے جس میں کمپیوٹر کو ایسے کام کرنے کے قابل بنایا جاتا ہے جن کے لیے عموماً انسانی ذہانت درکار ہوتی ہے، مثلاً زبان سمجھنا، نمونوں کی شناخت اور مسائل حل کرنا۔\n\nمثال: تعلیمی چیٹ بوٹ طلبہ کے سوالات سمجھ کر وضاحت فراہم کر سکتا ہے۔';
+ }
+ a.style.display='block';a.textContent=response;
+}
+</script></body></html>
